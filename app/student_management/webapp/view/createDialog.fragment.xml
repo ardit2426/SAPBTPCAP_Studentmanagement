@@ -1,0 +1,54 @@
+<core:FragmentDefinition
+   xmlns="sap.m"
+   xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form"
+   xmlns:core="sap.ui.core">
+   <Dialog
+      id="createDialog"
+      title ="Create Student">
+      <VBox class="sapUiSmallMargin">
+         <f:SimpleForm id="SimpleFormChange354"
+            editable="true"
+            layout="ResponsiveGridLayout"
+            title="Address"
+            labelSpanXL="3"
+            labelSpanL="3"
+            labelSpanM="3"
+            labelSpanS="12"
+            adjustLabelSpan="false"
+            emptySpanXL="4"
+            emptySpanL="4"
+            emptySpanM="4"
+            emptySpanS="0"
+            columnsXL="1"
+            columnsL="1"
+            columnsM="1"
+            singleContainerFullSize="false" >
+            <f:content>
+               <Label text="Id" />
+               <Input id="student_id" value="{ID}" />
+               <Label text="First Name" />
+               <Input id="student_firstName" value="{firstName}" />
+               <Label text="Last Name" />
+               <Input id="student_lastName" value="{lastName}" />
+               <Label text="Email" />
+               <Input id="student_email" value="{email}" />
+               <Label text="Age" />
+               <Input id="student_age" value="{age}" />
+               <Label text="Created At" />
+               <Input id="student_createAt" value="{createdAt}" />
+            </f:content>
+         </f:SimpleForm>
+	   </VBox>
+      <beginButton>
+         <Button
+            text="Save"
+            press=".onSaveDialog"/>
+      </beginButton>
+      <endButton>
+         <Button
+            text="Close"
+            press=".onCloseDialog"/>
+      </endButton>
+   </Dialog>
+</core:FragmentDefinition>

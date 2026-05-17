@@ -1,0 +1,61 @@
+<mvc:View
+    controllerName="com.studentmanagement.studentmanagement.controller.Student"
+    xmlns:table="sap.ui.table"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.m">
+
+    <m:Page id="page" title="{i18n>title}">
+        <m:content>
+        <m:Button text="Create" press="onCreate" />
+            <table:Table
+                rows="{/Students}"
+                selectionMode="MultiToggle"
+                paste=".onPaste"
+                ariaLabelledBy="title">
+                <table:extension>
+                    <m:OverflowToolbar style="Clear">
+                        <m:Title id="title" text="Products"/>
+                    </m:OverflowToolbar>
+                </table:extension>
+                <table:columns>
+                    <table:Column width="11rem">
+                        <m:Label text="Id" />
+                        <table:template>
+							<m:Text text="{ID}" wrapping="false" />
+                        </table:template>
+                    </table:Column>
+					 <table:Column width="11rem">
+                        <m:Label text="First Name" />
+                        <table:template>
+                            <m:Input value="{firstName}"/>
+                        </table:template>
+                    </table:Column>
+					 <table:Column width="11rem">
+                        <m:Label text="Last Name" />
+                        <table:template>
+                            <m:Input value="{lastName}"/>
+                        </table:template>
+                    </table:Column>
+					<table:Column width="11rem">
+                        <m:Label text="Email" />
+                        <table:template>
+                            <m:Input value="{email}"/>
+                        </table:template>
+                    </table:Column>
+					 <table:Column width="11rem">
+                        <m:Label text="Age" />
+                        <table:template>
+                            <m:Input value="{age}"/>
+                        </table:template>
+                    </table:Column>
+					 <table:Column width="11rem">
+                        <m:Label text="Created Date" />
+                        <table:template>
+                            <m:Input value="{createdAt}"/>
+                        </table:template>
+                    </table:Column>
+                </table:columns>
+            </table:Table>
+        </m:content>
+    </m:Page>
+</mvc:View>
